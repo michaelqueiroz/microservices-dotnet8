@@ -1,0 +1,18 @@
+WEB.CONFIG
+PDF/*
+.vs/
+GS.Boleto.Negocio/bin/
+GS.Boleto.Negocio/obj/
+GS.Negocios/bin/
+GS.Negocios/obj/
+GeraRelatorioOpenXml/bin/
+GeraRelatorioOpenXml/obj/
+MDA.UTIL/bin/
+MDA.UTIL/obj/
+bin/
+obj/
+
+/FolhaPagamento/Nis/Relatorios/DSGeracaoNIS1.Designer.vb
+/My Project/Settings.Designer.vb
+/My Project/Settings.settings
+/obj/Debug/DesignTimeResolveAssemblyReferencesInput.cache
